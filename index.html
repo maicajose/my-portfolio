@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@25.10.1/build/css/intlTelInput.min.css">
+    <script src="https://kit.fontawesome.com/a1f55ca430.js" crossorigin="anonymous"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+    <script type="text/javascript">
+        (function () {
+            emailjs.init({
+                publicKey: "-sZwbcGgBrVQGAUjn",
+            });
+        })();
+    </script>
+    <link rel="stylesheet" href="style.css">
+    <title>The Farm</title>
+</head>
+<body>
+    <header class="fixed-top">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg bg-light rounded-0 shadow-sm">
+                <div class="container">
+                    <div class="navbar-brand d-flex align-items-center">
+                        <img src="assets/image/Farm.png" alt="Logo" id="logo" width="80" height="80"
+                            class="d-inline-block align-text-center">
+                    </div>
+
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto gap-3">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="javascript:void(0)" data-target="home">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="javascript:void(0)" data-target="products">Products</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="javascript:void(0)" data-target="about">About Us</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="javascript:void(0)" data-target="contact">Contact Us</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="py-2">
+        <div class="container">
+            <div class="bg-image mb-4">
+                <p class="fs-3 fw-light txt-shadow">
+                    Fresh Produce & Healthy Livestock – Contact Us Today!
+                </p>
+            </div>
+
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h1>Welcome to The Farm</h1>
+                    <p>We offer fresh, locally grown fruits and healthy livestock.
+                        We believe in sustainable farming practices.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <img src="assets/image/Farm Intro Image.png" alt="Farm" class="img-fluid">
+                </div>
+            </div>
+            <br>
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <h1>Featured Products</h1>
+                </div>
+                <div class="col-md-12">
+                    <center>
+                        <table class="table text-center w-50">
+                            <tr>
+                                <th>Animals</th>
+                                <th>Plants</th>
+                            </tr>
+                            <tr>
+                                <td>Cow</td>
+                                <td>Wheat</td>
+                        
+                            </tr>
+                            <tr>
+                                <td>Pig</td>
+                                <td>Carrot</td>
+                        
+                            </tr>
+                        </table>
+                        <button type="button" class="btn btn-farm-outline" id="viewMoreBtn">View More</button>
+                    </center>
+                </div>
+            </div>
+        </div>
+    </section>
+    <br><br>
+    <section id="products" class="py-2">
+        <div class="container">
+            <div id="productsSentinel" aria-hidden="true"></div>
+            <div id="productsWrapper" class="d-none">
+
+                <h1 class="text-center mb-3">Our Products</h1>
+            
+                <!-- Sticky Search -->
+                <div class="sticky-top bg-white py-2">
+                    <div class="row justify-content-end">
+                        <div class="col-md-6">
+                            <div class="input-group mb-3">
+                                <input type="text" id="searchProd" class="form-control" placeholder="Search">
+                                <span class="input-group-text"><i class="fa-solid fa-magnifying-glass"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Products -->
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="assets/image/cow.jpg" class="card-img-top" alt="Cow-Image">
+                            <div class="card-body">
+                                <h3 class="card-title text-center">Cow</h3>
+                                <ul class="list-unstyled">
+                                    <li><strong>Price:</strong> 10$ - 30$</li>
+                                    <li><strong>Kg:</strong> 300 - 1000</li>
+                                    <li><strong>Lbs:</strong> 662 - 2205</li>
+                                    <li>Pricing is per kilogram/pounds and prices can be change depends on animals.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="assets/image/pig.jpg" class="card-img-top" alt="Pig-Image">
+                            <div class="card-body">
+                                <h3 class="card-title text-center">Pig</h3>
+                                <ul class="list-unstyled">
+                                    <li><strong>Price:</strong> 10$ - 30$</li>
+                                    <li><strong>Kg:</strong> 300 - 1000</li>
+                                    <li><strong>Lbs:</strong> 662 - 2205</li>
+                                    <li>Pricing is per kilogram/pounds and prices can be change depends on animals.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="assets/image/chicken.jpg" class="card-img-top" alt="Chicken-Image">
+                            <div class="card-body">
+                                <h3 class="card-title text-center">Chicken</h3>
+                                <ul class="list-unstyled">
+                                    <li><strong>Price:</strong> 10$ - 30$</li>
+                                    <li><strong>Kg:</strong> 300 - 1000</li>
+                                    <li><strong>Lbs:</strong> 662 - 2205</li>
+                                    <li>Pricing is per kilogram/pounds and prices can be change depends on animals.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="assets/image/wheat.jpg" class="card-img-top" alt="Wheat-Image">
+                            <div class="card-body">
+                                <h3 class="card-title text-center">Wheat</h3>
+                                <ul class="list-unstyled">
+                                    <li><strong>Price:</strong> 10$ - 30$</li>
+                                    <li><strong>Kg:</strong> 300 - 1000</li>
+                                    <li><strong>Lbs:</strong> 662 - 2205</li>
+                                    <li>Pricing is per kilogram/pounds and prices can be change depends on plants.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="assets/image/carrot.jpg" class="card-img-top" alt="Carrot-Image">
+                            <div class="card-body">
+                                <h3 class="card-title text-center">Carrot</h3>
+                                <ul class="list-unstyled">
+                                    <li><strong>Price:</strong> 10$ - 30$</li>
+                                    <li><strong>Kg:</strong> 300 - 1000</li>
+                                    <li><strong>Lbs:</strong> 662 - 2205</li>
+                                    <li>Pricing is per kilogram/pounds and prices can be change depends on plants.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="assets/image/carrot.jpg" class="card-img-top" alt="Wheat">
+                            <div class="card-body">
+                                <h3 class="card-title text-center">Carrot</h3>
+                                <ul class="list-unstyled">
+                                    <li><strong>Price:</strong> 10$ - 30$</li>
+                                    <li><strong>Kg:</strong> 300 - 1000</li>
+                                    <li><strong>Lbs:</strong> 662 - 2205</li>
+                                    <li>Pricing is per kilogram/pounds and prices can be change depends on plants.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <br><br>
+    <section id="about">
+        <div class="container">
+            <div class="farm-bg">
+                <div class="txt fw-light">
+                    <h1 class="fw-light">About The Farm</h1>
+                    <br><br>
+                    <p>Description / History</p>
+                    <p class="lh-lg">
+                        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Delectus nisi voluptatum suscipit pariatur magni recusandae hic nulla at rerum eum doloremque possimus voluptate quos in atque, vero inventore quisquam nemo.
+                        At laudantium explicabo in debitis molestias accusantium distinctio voluptate saepe facilis dolorem ipsam laborum commodi placeat voluptatem autem nobis dolores voluptas temporibus sint alias facere, libero ea aliquam. Facilis, corporis.
+                    </p>
+                </div>
+            </div>
+            <br>
+            <div class="row">
+                <div class="col">
+                    <div class="card text-bg-light mb-3 h-100">
+                        <div class="card-body">
+                            <h5 class="card-title text-center">Mission</h5>
+                            <br>
+                            <p class="card-text fw-light">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam nesciunt quod aut asperiores voluptatibus distinctio quos atque quam facilis officia voluptas quasi in ea deleniti dolore, perferendis ducimus deserunt. Non!
+                                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Error, quidem nobis iste eligendi corporis dolor dicta earum aspernatur quod modi quaerat maxime perspiciatis quas corrupti ipsam commodi doloribus facilis laudantium.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card text-bg-light mb-3 h-100">
+                        <div class="card-body">
+                            <h5 class="card-title text-center">Vision</h5>
+                            <br>
+                            <p class="card-text fw-light">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis odit nesciunt corporis explicabo animi quas ratione iusto molestias, quibusdam ullam, eaque maiores tenetur ab libero quam quisquam vel beatae labore.
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam omnis, velit non repellat facere tempore voluptate quasi libero excepturi mollitia id voluptates sed dolorum eveniet doloremque voluptas deserunt illo nihil?
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <br><br>
+    <section id="contact">
+        <div class="container">
+            <div class="row justify-content-center mb-5">
+                <div class="col-md-12 text-center mb-5">
+                    <h1>Contact Us</h1>
+                </div>
+
+                <div class="col-md-6">
+                    <form class="d-grid gap-5">
+                        <div>
+                            <label for="userName">Name</label>
+                            <input type="text" class="form-control" id="userName" placeholder="Full Name">
+                        </div>
+                        <div>
+                            <label for="userEmail" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="userEmail" placeholder="name@example.com">
+                        </div>
+                        <div>
+                            <label for="userPhone" class="form-label">Phone</label>
+                            <input id="userPhone" type="tel" class="form-control" inputmode="numeric" autocomplete="tel">
+                            <!-- <input type="hidden" id="phone_e164" name="phone_e164"> -->
+                        </div>
+                        <div id="alert-container"></div>
+                        <div>
+                            <label for="subject">Subject</label>
+                            <input type="text" class="form-control" id="subject" value="Inquiry" disabled>
+                        </div>
+                        <div>
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="3"></textarea>
+                        </div>
+                        
+                        <button type="button" class="btn btn-farm-outline" onclick="sendEmail()">Send</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <br>
+    <footer>
+        <div class="container">
+            <div class="content">
+                <div class="d-flex justify-content-between align-items-start flex-wrap">
+                
+                    <!-- Left: copyright -->
+                    <p class="mb-0"><i class="fa-regular fa-copyright"></i> 2025 The Farm. All rights reserved.</p>
+                
+                    <!-- Right: group (facebook + location) -->
+                    <div class="d-flex align-items-start mt-3 mt-lg-0">
+                
+                        <!-- Facebook -->
+                        <a href="#facebook" class="text-white text-decoration-none me-4 d-flex align-items-center">
+                            <i class="fa-brands fa-facebook me-2"></i> The Farm
+                        </a>
+                
+                        <!-- Location -->
+                        <div class="d-flex">
+                            <i class="fa-solid fa-location-dot me-2 mt-1"></i>
+                            <div>
+                                Barangay San Isidro<br>
+                                Philippines, <br> Near The Big Mango Tree
+                            </div>
+                        </div>
+                
+                    </div>
+                
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/intl-tel-input@25.10.1/build/js/intlTelInput.min.js"></script>
+<!-- intl-tel-input utils-->
+<!-- <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@18.6.1/build/js/utils.js"></script> -->
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

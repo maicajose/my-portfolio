@@ -1,0 +1,90 @@
+
+body {
+  font-family: 'Inter', sans-serif;
+  padding-top: 100px;
+}
+#logo {
+    border-radius: 50px;
+}
+#productsSentinel {
+  display: block;
+  height: 120px;
+  margin-top: -120px;
+}
+
+
+.nav-link.active,
+.nav-link.active:hover {
+  color: #198754 !important;
+  cursor: default;
+  border-bottom-color: transparent !important;
+}
+.nav-link {
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s, color 0.2s;
+}
+.nav-link:hover {
+  background-color: transparent !important;
+  color: #198754;
+  border-bottom-color: #1b4721;
+}
+.bg-image {
+    background-image: url('../../assets/image/Background Image.png');
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    min-height: 416px;
+    opacity: 0.8;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.txt-shadow {
+    color: #ffffff;
+    text-shadow: 0 2px 6px rgb(0 0 0);
+}
+.btn-farm-outline {
+  --bs-btn-color: #1b4721;
+  --bs-btn-border-color: #1b4721;
+  --bs-btn-bg: transparent;
+
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #1b4721;
+  --bs-btn-hover-border-color: #1b4721;
+
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #133418;
+  --bs-btn-active-border-color: #133418;
+
+  --bs-btn-disabled-color: #9aa09a;
+  --bs-btn-disabled-border-color: #9aa09a;
+
+  border-radius: 0.5rem;
+  padding: 0.5rem 1.25rem;
+  font-weight: 500;
+}
+mark {
+  background: #198754;
+}
+.farm-bg {
+  background-image: url('../../assets/image/Farm Image.png');
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  min-height: 700px;
+  opacity: 0.8;
+  position: relative;
+}
+.txt {
+  max-width: 400px;
+  max-height: 700px;
+  padding: 5rem 3rem;
+}
+footer .content{
+  background-color: #1B4721;
+  padding: 1.5rem 3rem 1rem;
+  color: #ffffff;
+  font-weight: 200;
+}
