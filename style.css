@@ -29,7 +29,7 @@ body {
   border-bottom-color: #1b4721;
 }
 .bg-image {
-    background-image: url('../../assets/image/Background Image.png');
+    background-image: url('../../assets/image/BackgroundImage.png');
     background-size: cover;
     background-position: center;
     color: #ffffff;
@@ -69,7 +69,7 @@ mark {
   background: #198754;
 }
 .farm-bg {
-  background-image: url('../../assets/image/Farm Image.png');
+  background-image: url('../../assets/image/FarmImage.png');
   background-size: cover;
   background-position: center;
   color: #ffffff;
